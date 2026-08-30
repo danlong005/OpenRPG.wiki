@@ -1,30 +1,50 @@
 # IBM i Compatibility
 
-OpenRPG is a clean-room RPG IV compiler: it was written from IBM's published
-language reference, not from IBM's source. That raises an obvious question —
-**is the RPG it accepts actually RPG?**
+Every test source is compiled by **IBM's own ILE RPG compiler** on IBM i 7.5,
+and its verdict compared with OpenRPG's. This is the independent check on the
+compiler: `tests/expected_output` is regenerated from OpenRPG's own output, so
+the local suite can only ever confirm what OpenRPG already does.
 
-To answer it, the entire test corpus is compiled on a real IBM i (7.5) by
-**IBM's own ILE RPG compiler**, and its verdict is compared with OpenRPG's.
-This is the only check that can find source OpenRPG accepts but real RPG
-rejects, because `tests/expected_output` is regenerated from OpenRPG's own
-output — the local suite can only ever confirm what OpenRPG already does.
+## 58% agreement
 
-## Current results
+**On 129 of 221 test sources, OpenRPG and IBM's compiler reach the same
+verdict.** Agreement counts both directions: source both compilers accept, and
+source both compilers reject. A shared rejection is a success — it means
+OpenRPG refuses the same invalid RPG that IBM does.
 
-| | |
+| | IBM accepts | IBM rejects |
+|---|---|---|
+| **OpenRPG accepts** | 88 &nbsp;✅ | 80 |
+| **OpenRPG rejects** | 12 | 41 &nbsp;✅ |
+
+- **88** valid programs both compile.
+- **41** invalid programs both reject — these are the negative tests,
+  confirmed against a second compiler rather than trusted on their filename.
+- **80** OpenRPG accepts and IBM rejects.
+- **12** OpenRPG rejects and IBM accepts.
+
+## What the disagreements are
+
+Not every disagreement is a language difference. Of the 80 sources
+OpenRPG accepts and IBM rejects:
+
+| Cause | Files |
 |---|---|
-| Test sources compiled by IBM | **221** |
-| Accepted by IBM's compiler | **100** |
-| Rejected | 121 |
+| not a standalone program | 21 |
+| other language difference | 20 |
+| fixed-format or language rule | 17 |
+| embedded SQL precompile | 16 |
+| references IBM i objects | 6 |
 
-**A rejection is not automatically a defect.** 43 of the 121
-rejections are *negative tests* — sources that exist to be rejected, where IBM
-agreeing with OpenRPG that they are invalid is the passing result. Others
-reference IBM i objects (files, data areas) that only exist on a configured
-system, or are fragments that were never standalone programs.
+**43** of those come from the test environment rather than the language:
+sources referencing IBM i files and data areas that exist only on a configured
+system, fragments that were never standalone programs, and embedded SQL that
+fails to precompile because of the verification job's locale. Setting those
+aside, agreement is **72%** (129 of 178).
 
-Comparing both compilers' verdicts directly, **129 of 221 agree**.
+That leaves **49** genuine language divergences: 37 where
+OpenRPG is more permissive than IBM, and 12 where it is stricter.
+Both directions are tracked in `TODO.md`.
 
 ## Portability notes
 
