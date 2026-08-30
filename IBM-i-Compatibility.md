@@ -92,22 +92,4 @@ These are features, not bugs — but source using them is not portable:
 - **Free-format DDS** for display files (OpenDSPF), where IBM accepts only
   column-based DDS.
 
-## Running the check yourself
-
-The verdicts are recorded in `ibmi-conformance-baseline.json`, keyed by the
-SHA-256 of each source, so a report needs no network:
-
-```bash
-scripts/conformance-summary.py --out compatibility.md
-```
-
-Verifying against the machine needs an IBM i account and SSH access:
-
-```bash
-PUB400_USER=youruser scripts/ibmi-conformance.sh --changed-only
-```
-
-CI checks on every push that no test source has drifted from its verified
-verdict, and re-verifies changed sources weekly.
-
 <sub>Baseline generated 2026-08-30T21:52:48+00:00 against IBM i 7.5.</sub>
