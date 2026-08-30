@@ -30,4 +30,5 @@
 - [Multi-Module Programs](Multi-Module-Programs)
 - [Environment Variables](Environment-Variables)
 - [Testing](Testing)
+- [IBM i Compatibility](IBM-i-Compatibility)
 - [Complete Example: Employee Report](Complete-Example-Employee-Report)
