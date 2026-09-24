@@ -41,7 +41,7 @@ DSPLY '--- Employee Report ---';
 EXEC SQL FETCH empCur INTO :emp.id, :emp.name, :emp.salary;
 
 DOW SQLCOD = 0;
-  DSPLY %CHAR(emp.id) + '  ' + %TRIM(emp.name) + '  $' + %CHAR(emp.salary);
+  DSPLY (%CHAR(emp.id) + '  ' + %TRIM(emp.name) + '  $' + %CHAR(emp.salary));
   total += emp.salary;
   count += 1;
   EXEC SQL FETCH empCur INTO :emp.id, :emp.name, :emp.salary;
@@ -50,8 +50,8 @@ ENDDO;
 EXEC SQL CLOSE empCur;
 
 DSPLY '-----------------------';
-DSPLY 'Employees: ' + %CHAR(count);
-DSPLY 'Total Payroll: $' + %CHAR(total);
+DSPLY ('Employees: ' + %CHAR(count));
+DSPLY ('Total Payroll: $' + %CHAR(total));
 
 EXEC SQL DISCONNECT;
 

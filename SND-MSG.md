@@ -31,6 +31,6 @@ SND-MSG *DIAG msg;
 MONITOR;
   SND-MSG *ESCAPE 'Validation failed';
 ON-ERROR;
-  DSPLY 'Caught: ' + %CHAR(%STATUS);
+  DSPLY ('Caught: ' + %CHAR(%STATUS));
 ENDMON;
 ```

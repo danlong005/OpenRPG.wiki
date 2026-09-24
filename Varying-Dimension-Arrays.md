@@ -13,7 +13,7 @@ scores(1) = 90;
 scores(2) = 85;
 // ...
 
-DSPLY 'Count: ' + %CHAR(%ELEM(scores));   // 5
+DSPLY ('Count: ' + %CHAR(%ELEM(scores)));   // 5
 ```
 
 ### DIM(\*AUTO) — Grows Automatically

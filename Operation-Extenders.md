@@ -32,7 +32,7 @@ Prevents a runtime error from halting the program. After the operation, check
 ```rpgle
 CALLP(E) riskProc(arg);
 IF %ERROR;
-  DSPLY 'Call failed: ' + %CHAR(%STATUS);
+  DSPLY ('Call failed: ' + %CHAR(%STATUS));
 ENDIF;
 
 EVAL(E) x = someCalc();

@@ -3,7 +3,7 @@
 ### String Functions
 
 ```rpgle
-DCL-S s VARCHAR(100);
+DCL-S s VARCHAR(50);
 
 s = '  Hello World  ';
 DSPLY %TRIM(s);         // 'Hello World'

@@ -56,7 +56,7 @@ element, and the target DS array receives one element per child:
 
 ```rpgle
 DCL-DS item QUALIFIED DIM(5);
-  name  VARCHAR(50);
+  name  VARCHAR(30);
   qty   INT(10);
   price PACKED(9:2);
 END-DS;
@@ -68,8 +68,8 @@ xml = '<items>' +
 
 XML-INTO item %XML(xml : 'case=any path=items');
 
-DSPLY item(1).name + ' qty=' + %CHAR(item(1).qty);   // Widget qty=5
-DSPLY item(2).name + ' qty=' + %CHAR(item(2).qty);   // Gadget qty=3
+DSPLY (item(1).name + ' qty=' + %CHAR(item(1).qty));   // Widget qty=5
+DSPLY (item(2).name + ' qty=' + %CHAR(item(2).qty));   // Gadget qty=3
 ```
 
 Use `DIM(*VAR: n)` to handle a variable number of elements:
@@ -82,7 +82,7 @@ END-DS;
 
 XML-INTO emp %XML(xml : 'case=any path=employees');
 
-DSPLY 'Count: ' + %CHAR(%ELEM(emp));
+DSPLY ('Count: ' + %CHAR(%ELEM(emp)));
 ```
 
 ### Nested Data Structures with LIKEDS

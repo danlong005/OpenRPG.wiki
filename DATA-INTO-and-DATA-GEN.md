@@ -44,6 +44,7 @@ DCL-DS item QUALIFIED;
 END-DS;
 
 DCL-S json VARCHAR(300);
+DCL-S dspLine VARCHAR(52);   // DSPLY shows at most 52 characters
 
 item.id    = 42;
 item.price = 19.99;
@@ -51,7 +52,8 @@ item.label = 'Widget';
 
 DATA-GEN item %DATA(json : 'doc=string');
 
-DSPLY json;   // {"id":42,"price":19.99,"label":"Widget"}
+dspLine = json;
+DSPLY dspLine;   // {"id":42,"price":19.99,"label":"Widget"}
 ```
 
 ### Numeric Types

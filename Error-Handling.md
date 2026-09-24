@@ -15,7 +15,7 @@ ENDMON;
 
 ```rpgle
 BEGSR *PSSR;
-  DSPLY 'Unhandled error: ' + %CHAR(%STATUS);
+  DSPLY ('Unhandled error: ' + %CHAR(%STATUS));
 ENDSR;
 ```
 
@@ -23,7 +23,7 @@ ENDSR;
 
 ```rpgle
 DCL-PROC ProcessData;
-  DCL-PI;
+  DCL-PI *N;
   END-PI;
   DCL-S abnormal IND;
 

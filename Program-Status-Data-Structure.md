@@ -26,10 +26,10 @@ END-DS;
 
 ```rpgle
 IF %TRIM(PgmInfo.UserID) <> '';
-  DSPLY 'Running as: ' + PgmInfo.UserID;
+  DSPLY ('Running as: ' + PgmInfo.UserID);
 ENDIF;
 
-DSPLY 'Started: ' + PgmInfo.RunDate + ' ' + PgmInfo.RunTime;
+DSPLY ('Started: ' + PgmInfo.RunDate + ' ' + PgmInfo.RunTime);
 ```
 
 The PSDS also syncs before every `ON-ERROR` handler fires, so you can read

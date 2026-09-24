@@ -6,15 +6,22 @@ All programs begin with `**FREE` to indicate free-format RPG IV:
 **FREE
 
 // Declarations go here
-DCL-S name VARCHAR(50);
+DCL-S name VARCHAR(40);
 
 // Executable statements
 name = 'World';
-DSPLY 'Hello, ' + %TRIM(name) + '!';
+DSPLY ('Hello, ' + %TRIM(name) + '!');
 
 *INLR = *ON;
 RETURN;
 ```
+
+`DSPLY` follows IBM i's rules. An expression must be in parentheses —
+`DSPLY ('Total: ' + x);`, not `DSPLY 'Total: ' + x;` — and the message may be
+at most 52 characters, judged at compile time from the declared lengths of
+what it shows (`'Hello, '` + a `VARCHAR(40)` + `'!'` is 48). To show something
+longer, assign it to a `VARCHAR(52)` work field and display that; the
+assignment keeps the first 52 characters.
 
 ### Comments
 

@@ -5,9 +5,11 @@ Read environment variables at runtime with `%GETENV`:
 ```rpgle
 DCL-S home VARCHAR(200);
 DCL-S dbUrl VARCHAR(300);
+DCL-S dspLine VARCHAR(52);   // DSPLY shows at most 52 characters
 
 home = %GETENV('HOME');
-DSPLY 'Home directory: ' + home;
+dspLine = 'Home directory: ' + home;
+DSPLY dspLine;
 
 dbUrl = %GETENV('DATABASE_URL');
 IF dbUrl = '';

@@ -8,7 +8,7 @@ For larger applications, split code across modules:
 CTL-OPT NOMAIN;
 
 DCL-PROC Add EXPORT;
-  DCL-PI INT(10);
+  DCL-PI *N INT(10);
     a INT(10) VALUE;
     b INT(10) VALUE;
   END-PI;

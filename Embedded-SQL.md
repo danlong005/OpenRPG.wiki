@@ -35,7 +35,7 @@ DSPLY empName;
 
 // Check SQLCODE after operations
 IF SQLCOD <> 0;
-  DSPLY 'SQL error: ' + %CHAR(SQLCOD);
+  DSPLY ('SQL error: ' + %CHAR(SQLCOD));
 ENDIF;
 
 // Clean up
@@ -54,7 +54,7 @@ Use cursors to iterate over result sets:
 **FREE
 
 DCL-S connStr VARCHAR(200);
-DCL-S name    VARCHAR(50);
+DCL-S name    VARCHAR(30);
 DCL-S salary  PACKED(9:2);
 
 connStr = 'Driver={SQLite3};Database=myapp.sqlite;';
@@ -70,7 +70,7 @@ EXEC SQL OPEN empCur;
 
 EXEC SQL FETCH empCur INTO :name, :salary;
 DOW SQLCOD = 0;
-  DSPLY name + ': ' + %CHAR(salary);
+  DSPLY (name + ': ' + %CHAR(salary));
   EXEC SQL FETCH empCur INTO :name, :salary;
 ENDDO;
 
@@ -85,7 +85,7 @@ You can fetch directly into a qualified data structure:
 ```rpgle
 DCL-DS emp QUALIFIED;
   id   INT(10);
-  name VARCHAR(50);
+  name VARCHAR(30);
   salary PACKED(9:2);
 END-DS;
 
@@ -96,7 +96,7 @@ EXEC SQL OPEN c1;
 
 EXEC SQL FETCH NEXT FROM c1 INTO :emp;
 DOW SQLSTATE < '02000';
-  DSPLY %CHAR(emp.id) + ' ' + %TRIM(emp.name);
+  DSPLY (%CHAR(emp.id) + ' ' + %TRIM(emp.name));
   EXEC SQL FETCH NEXT FROM c1 INTO :emp;
 ENDDO;
 
@@ -207,7 +207,7 @@ EXEC SQL UPDATE employees SET salary = salary * 1.1
   WHERE department = 'ENG';
 
 EXEC SQL GET DIAGNOSTICS :rowCount = ROW_COUNT;
-DSPLY 'Updated ' + %CHAR(rowCount) + ' employees';
+DSPLY ('Updated ' + %CHAR(rowCount) + ' employees');
 ```
 
 ### SQLCODE and SQLSTATE
@@ -225,6 +225,6 @@ EXEC SQL SELECT name INTO :empName FROM employees WHERE id = 999;
 IF SQLCOD = 100;
   DSPLY 'Employee not found';
 ELSEIF SQLCOD < 0;
-  DSPLY 'SQL error: ' + %CHAR(SQLCOD);
+  DSPLY ('SQL error: ' + %CHAR(SQLCOD));
 ENDIF;
 ```
