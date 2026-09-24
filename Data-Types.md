@@ -16,4 +16,3 @@
 | `TIME` | `DCL-S x TIME;` | Time value |
 | `TIMESTAMP` | `DCL-S x TIMESTAMP;` | Timestamp value |
 | `POINTER` | `DCL-S x POINTER;` | Memory pointer |
-| `BOOLEAN` | `DCL-S x BOOLEAN;` | Boolean (true/false) |
