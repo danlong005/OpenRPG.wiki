@@ -1,7 +1,9 @@
 # SND-MSG
 
-`SND-MSG` sends a message to the program message queue. In OpenRPG, `*INFO` and
-`*DIAG` messages are written to stderr. `*ESCAPE` raises a catchable exception.
+`SND-MSG` sends a message to the program message queue. The message type is one
+of `*INFO` (the default), `*DIAG`, `*COMP`, `*STATUS`, `*NOTIFY` or `*ESCAPE`. In
+OpenRPG every message is written to stderr, prefixed with its type, and
+`*ESCAPE` also raises a catchable exception.
 
 ### Syntax
 
@@ -10,8 +12,11 @@ SND-MSG *INFO 'Informational message';
 SND-MSG *DIAG 'Diagnostic detail';
 SND-MSG *ESCAPE 'Fatal error text';
 
-// TYPE() keyword form
-SND-MSG TYPE(*INFO) 'Processing complete';
+SND-MSG *COMP 'Processing complete';
+
+// %TARGET names the receiving call-stack entry. It is accepted and has no
+// effect here, since every message goes to stderr.
+SND-MSG *INFO 'Sent to the caller' %TARGET(*CALLER);
 
 // Bare form — defaults to *INFO
 SND-MSG 'Something happened';
@@ -21,6 +26,9 @@ DCL-S msg VARCHAR(100);
 msg = 'Row count: ' + %CHAR(rowCount);
 SND-MSG *DIAG msg;
 ```
+
+The type is written directly after `SND-MSG`. `SND-MSG TYPE(*INFO) 'text'` is
+rejected: IBM i reads `TYPE` as a variable name (RNF0203).
 
 ### Catching \*ESCAPE with MONITOR
 

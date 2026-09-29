@@ -1,6 +1,7 @@
 # Environment Variables
 
-Read environment variables at runtime with `%GETENV`:
+Read environment variables at runtime with `%GETENV`. It is an OpenRPG
+extension: IBM i has no such built-in, so source using it compiles only here.
 
 ```rpgle
 DCL-S home VARCHAR(200);

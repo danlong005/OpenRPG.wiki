@@ -31,4 +31,11 @@ assignment keeps the first 52 characters.
 
 ### Statement Terminator
 
-Statements end with a semicolon (`;`).
+Statements end with a semicolon (`;`), one statement to a line: after the
+semicolon only a comment may follow (IBM: RNF5508). A statement may run over
+several lines.
+
+```rpgle
+total = 0;          // fine: a comment after the semicolon
+count = 0;  i = 1;  // rejected: two statements on one line
+```

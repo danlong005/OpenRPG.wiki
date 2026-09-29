@@ -158,9 +158,12 @@ DCL-S names    VARCHAR(50) DIM(10);
 DCL-S nRows    INT(10);
 
 // Multi-row insert from arrays
-ids(1) = 1;  names(1) = 'Alice';
-ids(2) = 2;  names(2) = 'Bob';
-ids(3) = 3;  names(3) = 'Charlie';
+ids(1) = 1;
+names(1) = 'Alice';
+ids(2) = 2;
+names(2) = 'Bob';
+ids(3) = 3;
+names(3) = 'Charlie';
 
 nRows = 3;
 EXEC SQL INSERT INTO employees (id, name)

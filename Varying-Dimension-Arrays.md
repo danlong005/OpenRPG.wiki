@@ -33,30 +33,29 @@ DSPLY %CHAR(%ELEM(tags));    // 3
 
 ### %ELEM(\*ALLOC) and %ELEM(\*KEEP)
 
-Control the underlying buffer capacity separately from the active element count:
+`%ELEM(array : *ALLOC)` is the number of elements allocated, as distinct from
+the number in use. A `DIM(*VAR)` array is allocated to its maximum, so on IBM
+i and here it reports the `DIM` maximum. Neither the allocation nor the count
+can be set above that maximum (IBM: RNF7563).
+
+`%ELEM(array : *KEEP) = n` changes the element count like `%ELEM(array) = n`,
+leaving the allocation as it is:
 
 ```rpgle
-DCL-S nums INT(10) DIM(*VAR: 10);
+DCL-S nums INT(10) DIM(*VAR: 100);
 
-// Expand allocation beyond the declared max
-%ELEM(nums : *ALLOC) = 50;
-DSPLY %CHAR(%ELEM(nums : *ALLOC));   // 50 — capacity
-DSPLY %CHAR(%ELEM(nums));            // 0  — active size unchanged
+DSPLY %CHAR(%ELEM(nums : *ALLOC));   // 100 — allocated
+DSPLY %CHAR(%ELEM(nums));            // 0   — in use
 
-// Populate 5 elements
 %ELEM(nums) = 5;
 FOR i = 1 TO 5;
   nums(i) = i * 10;
 ENDFOR;
 
-// Shrink active count without releasing the buffer
 %ELEM(nums : *KEEP) = 3;
-DSPLY %CHAR(%ELEM(nums));            // 3  — active size
-DSPLY %CHAR(%ELEM(nums : *ALLOC));   // 50 — capacity still intact
+DSPLY %CHAR(%ELEM(nums));            // 3
+DSPLY %CHAR(%ELEM(nums : *ALLOC));   // 100
 ```
-
-Use `*KEEP` when you want to reuse the same buffer across iterations without
-repeated reallocations.
 
 ### Arrays of Data Structures
 
