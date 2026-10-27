@@ -6,34 +6,34 @@ Every test program that runs on its own is compiled with IBM's ILE RPG compiler 
 
 ## Execution rating
 
-# 94.2%
+# 99.1%
 
-**212 of 225** programs that should run the same on IBM i as with rpgc do: they display exactly the same output. Trailing blanks are ignored (DSPLY does not show them); nothing else is.
+**222 of 224** programs that should run the same on IBM i as with rpgc do: they display exactly the same output. Trailing blanks are ignored (DSPLY does not show them); nothing else is.
 
 **What this rating means:** it counts the programs that should behave the same on both platforms. A program that differs **by design** — because the system it runs on differs (a pointer is 16 bytes on IBM i, a hex literal is EBCDIC there, a parser rpgc builds in is a separate program on IBM i) — is expected to differ, and is not counted against the rating. The reason for each is under Details.
 
 | | Programs |
 |---|---|
-| Should run the same, and do | 212 |
-| Should run the same, and do not ⚠️ | 13 |
-| Differ by design (the platform) | 13 |
+| Should run the same, and do | 222 |
+| Should run the same, and do not ⚠️ | 2 |
+| Differ by design (the platform) | 14 |
 
 | | |
 |---|---|
-| Page generated | 2026-10-27 15:58 UTC |
+| Page generated | 2026-10-27 17:30 UTC |
 | Last run on IBM i | 2026-10-27 |
-| Source | [`9c42164`](https://github.com/danlong005/OpenRPG/commit/9c42164d896ea02cd014aee0c2655a2a28f4ef37) |
-| Workflow run | [40535543186](https://github.com/danlong005/OpenRPG/actions/runs/40535543186) |
+| Source | [`e24acb9`](https://github.com/danlong005/OpenRPG/commit/e24acb9355a36ceddae723b75af476b48be24702) |
+| Workflow run | [40550455795](https://github.com/danlong005/OpenRPG/actions/runs/40550455795) |
 
 ## Summary
 
 | | Same on IBM i | Differs | Total |
 |---|---|---|---|
-| **Should run the same** | 212 | 13 | 225 |
-| **Differs by design** | 0 | 13 | 13 |
-| Total | 212 | 26 | 238 |
+| **Should run the same** | 222 | 2 | 224 |
+| **Differs by design** | 0 | 14 | 14 |
+| Total | 222 | 16 | 238 |
 
-**225 of 238 programs behave as expected on IBM i.** The other 13 are marked ⚠️ below: rpgc does something IBM i does not (work to do), the test relies on something IBM i does not do, or the cause is not established yet. A program that differs by design but ran the same would be marked too: its note is out of date.
+**236 of 238 programs behave as expected on IBM i.** The other 2 are marked ⚠️ below: rpgc does something IBM i does not (work to do), the test relies on something IBM i does not do, or the cause is not established yet. A program that differs by design but ran the same would be marked too: its note is out of date.
 
 42 run tests are not run on IBM i; see [Not run](#not-run).
 
@@ -42,8 +42,8 @@ Every test program that runs on its own is compiled with IBM's ILE RPG compiler 
 | Cause | Programs |
 |---|---|
 | The test relies on something IBM i does not do | 1 |
-| Not yet investigated | 12 |
-| Differs by design, following from the platform | 13 |
+| Not yet investigated | 1 |
+| Differs by design, following from the platform | 14 |
 
 ## All programs (238)
 
@@ -51,252 +51,252 @@ Every test program that runs on its own is compiled with IBM's ILE RPG compiler 
 
 | Program | Match? | IBM i | rpgc | Same | Details | Run |
 |---|:-:|:-:|:-:|:-:|---|---|
-| [test01_hello](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test01_hello.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test02_arithmetic](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test02_arithmetic.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test03_types](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test03_types.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test04_bifs](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test04_bifs.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test05_if](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test05_if.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test06_loops](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test06_loops.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test07_select](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test07_select.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test08_procedures](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test08_procedures.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test09_datastructs](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test09_datastructs.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test10_bifs_expanded](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test10_bifs_expanded.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test12_monitor](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test12_monitor.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test13_subroutines](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test13_subroutines.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test14_indicators](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test14_indicators.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test15_dou](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test15_dou.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test16_copy](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test16_copy.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test17_constants](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test17_constants.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test18_datetime](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test18_datetime.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test19_math_bifs](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test19_math_bifs.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test20_memory_bifs](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test20_memory_bifs.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test21_parms](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test21_parms.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test22_status_error](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test22_status_error.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test23_reset_clear](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test23_reset_clear.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test24_max_min](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test24_max_min.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test25_dclf](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test25_dclf.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test26_pointers](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test26_pointers.rpgle) | No | ✅ | ✅ | ❌ | [why](#test26_pointers) | 2026-10-27 |
-| [test27_arrays](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test27_arrays.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test28_conditional](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test28_conditional.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test29_dclsubf_parm](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test29_dclsubf_parm.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test30_like](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test30_like.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test31_lookup_sorta](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test31_lookup_sorta.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test32_editc_editw](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test32_editc_editw.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test33_replace](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test33_replace.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test34_check](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test34_check.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test35_evalcorr](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test35_evalcorr.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test36_ds_params](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test36_ds_params.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test37_inzsr](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test37_inzsr.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test38_ctlopt](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test38_ctlopt.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test39_figconst](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test39_figconst.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test40_evalr_leavesr](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test40_evalr_leavesr.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test41_string_bifs](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test41_string_bifs.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test42_onexit](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test42_onexit.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test43_static](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test43_static.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test44_alloc](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test44_alloc.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test45_array_bifs](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test45_array_bifs.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test46_options](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test46_options.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test47_test](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test47_test.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test50_numeric_bifs](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test50_numeric_bifs.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test51_string_bifs](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test51_string_bifs.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test52_array_bifs](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test52_array_bifs.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test53_datetime_bifs](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test53_datetime_bifs.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test54_memory_bifs](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test54_memory_bifs.rpgle) | No | ✅ | ✅ | ❌ | [why](#test54_memory_bifs) | 2026-10-27 |
-| [test55_figconst](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test55_figconst.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test56_ctlopt_main](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test56_ctlopt_main.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test57_datfmt](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test57_datfmt.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test58_foreach_in](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test58_foreach_in.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test59_passed_omitted](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test59_passed_omitted.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test60_datatypes](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test60_datatypes.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test62_overlay_pos](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test62_overlay_pos.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test64_omit](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test64_omit.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test65_actgrp](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test65_actgrp.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test66_pssr](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test66_pssr.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test67_pssr_error](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test67_pssr_error.rpgle) | Yes | ❌ | ❌ | ✅ |  | 2026-10-27 |
-| [test68_bitwise_power](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test68_bitwise_power.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test69_scanr](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test69_scanr.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test70_editflt_unsh](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test70_editflt_unsh.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test71_enum_boolean](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test71_enum_boolean.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test72_dim_var](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test72_dim_var.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test73_date_formats](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test73_date_formats.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test74_concat](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test74_concat.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test75_tlookup_elem](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test75_tlookup_elem.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test76_ds_dim_var](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test76_ds_dim_var.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test87](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test87.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test88](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test88.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test89](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test89.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test90_psds_basic](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test90_psds_basic.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test91_psds_monitor](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test91_psds_monitor.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test92_data_area_lda](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test92_data_area_lda.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test93_data_area_named](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test93_data_area_named.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test94_extender_h](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test94_extender_h.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test95_extender_e](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test95_extender_e.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test96_da_status401](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test96_da_status401.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test99_data_into](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test99_data_into.rpgle) | No | ❌ | ✅ | ❌ | [why](#test99_data_into) | 2026-10-27 |
-| [test100_data_gen](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test100_data_gen.rpgle) | No | ❌ | ✅ | ❌ | [why](#test100_data_gen) | 2026-10-27 |
-| [test101_user](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test101_user.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test102_snd_msg](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test102_snd_msg.rpgle) | No | ✅ | ✅ | ❌ | [why](#test102_snd_msg) | 2026-10-27 |
-| [test110_overload](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test110_overload.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test111_elem_alloc](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test111_elem_alloc.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test112_data_into_csv](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test112_data_into_csv.rpgle) | No | ❌ | ✅ | ❌ | [why](#test112_data_into_csv) | 2026-10-27 |
-| [test113_data_gen_csv](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test113_data_gen_csv.rpgle) | No | ❌ | ✅ | ❌ | [why](#test113_data_gen_csv) | 2026-10-27 |
-| [test114_data_into_json_parser](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test114_data_into_json_parser.rpgle) | No | ❌ | ✅ | ❌ | [why](#test114_data_into_json_parser) | 2026-10-27 |
-| [test115_dump](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test115_dump.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test116_fixed_hd](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test116_fixed_hd.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test117_fixed_free_hello](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test117_fixed_free_hello.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test120_fixed_varchar](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test120_fixed_varchar.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test121_fixed_varchar_subfield](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test121_fixed_varchar_subfield.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test123_fixed_ds_dim](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test123_fixed_ds_dim.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test124_fixed_overlay](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test124_fixed_overlay.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test125_fixed_cspec_if](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test125_fixed_cspec_if.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test126_fixed_cspec_dow_dou](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test126_fixed_cspec_dow_dou.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test127_fixed_cspec_for](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test127_fixed_cspec_for.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test128_fixed_cspec_select](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test128_fixed_cspec_select.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test129_fixed_cspec_subr](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test129_fixed_cspec_subr.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test130_fixed_cspec_eval_callp](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test130_fixed_cspec_eval_callp.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test131_fixed_cspec_clear_sorta](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test131_fixed_cspec_clear_sorta.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test132_fixed_cspec_monitor](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test132_fixed_cspec_monitor.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test133_fixed_cspec_continuation](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test133_fixed_cspec_continuation.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test134_fixed_cspec_mixed_free](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test134_fixed_cspec_mixed_free.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test139_fixed_copy_dspec](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test139_fixed_copy_dspec.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test140_fixed_copy_cspec](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test140_fixed_copy_cspec.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test141_fixed_copy_nested](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test141_fixed_copy_nested.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test142_fixed_copy_in_free](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test142_fixed_copy_in_free.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test148_fixed_cspec_goto_tag](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test148_fixed_cspec_goto_tag.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test149_fixed_cspec_goto_in_begsr](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test149_fixed_cspec_goto_in_begsr.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test150_fixed_cspec_arith](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test150_fixed_cspec_arith.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test151_fixed_cspec_zadd_zsub](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test151_fixed_cspec_zadd_zsub.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test154_fixed_ispec_single](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test154_fixed_ispec_single.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test155_fixed_ispec_multi](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test155_fixed_ispec_multi.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test156_fixed_ispec_field_ind](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test156_fixed_ispec_field_ind.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test157_fixed_ispec_update](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test157_fixed_ispec_update.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test158_fixed_ospec_editcode](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test158_fixed_ospec_editcode.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test159_fixed_ispec_zone](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test159_fixed_ispec_zone.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test161_fixed_subf_dim](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test161_fixed_subf_dim.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test162_fixed_subf_like](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test162_fixed_subf_like.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test163_subfield_like_dim](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test163_subfield_like_dim.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test164_fixed_cspec_cond_ind](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test164_fixed_cspec_cond_ind.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test167_fixed_cspec_cond_anor](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test167_fixed_cspec_cond_anor.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test170_fixed_cspec_move](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test170_fixed_cspec_move.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test175_fixed_cspec_call_parm](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test175_fixed_cspec_call_parm.rpgle) | Yes | ❌ | ✅ | ❌ ⚠️ | [why](#test175_fixed_cspec_call_parm) | 2026-10-27 |
-| [test177_fixed_cspec_call_var](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test177_fixed_cspec_call_var.rpgle) | Yes | ❌ | ✅ | ❌ ⚠️ | [why](#test177_fixed_cspec_call_var) | 2026-10-27 |
-| [test180_fixed_cspec_modern_opcodes](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test180_fixed_cspec_modern_opcodes.rpgle) | No | ❌ | ✅ | ❌ | [why](#test180_fixed_cspec_modern_opcodes) | 2026-10-27 |
-| [test182_fixed_cspec_cas_cab](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test182_fixed_cspec_cas_cab.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test186_fixed_cspec_comp](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test186_fixed_cspec_comp.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test191_fixed_cspec_move_num](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test191_fixed_cspec_move_num.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test192_fixed_cspec_move_char_to_num](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test192_fixed_cspec_move_char_to_num.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test193_fixed_cspec_move_num_to_char](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test193_fixed_cspec_move_num_to_char.rpgle) | Yes | ✅ | ✅ | ❌ ⚠️ | [why](#test193_fixed_cspec_move_num_to_char) | 2026-10-27 |
-| [test196_fixed_cspec_move_data_exc](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test196_fixed_cspec_move_data_exc.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test197_fixed_cspec_plist](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test197_fixed_cspec_plist.rpgle) | Yes | ❌ | ✅ | ❌ ⚠️ | [why](#test197_fixed_cspec_plist) | 2026-10-27 |
-| [test198_fixed_cspec_parm_f1f2](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test198_fixed_cspec_parm_f1f2.rpgle) | Yes | ❌ | ✅ | ❌ ⚠️ | [why](#test198_fixed_cspec_parm_f1f2) | 2026-10-27 |
-| [test204_fixed_cspec_entry_caller](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test204_fixed_cspec_entry_caller.rpgle) | Yes | ❌ | ✅ | ❌ ⚠️ | [why](#test204_fixed_cspec_entry_caller) | 2026-10-27 |
-| [test205_fixed_cspec_entry_f2](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test205_fixed_cspec_entry_f2.rpgle) | Yes | ❌ | ✅ | ❌ ⚠️ | [why](#test205_fixed_cspec_entry_f2) | 2026-10-27 |
-| [test208_fixed_cspec_move_date](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test208_fixed_cspec_move_date.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test209_fixed_cspec_move_dt_nosep](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test209_fixed_cspec_move_dt_nosep.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test210_fixed_cspec_move_timestamp](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test210_fixed_cspec_move_timestamp.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test211_fixed_cspec_move_dt_align](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test211_fixed_cspec_move_dt_align.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test212_fixed_cspec_move_dt_err](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test212_fixed_cspec_move_dt_err.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test215_prog_ar_aging](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test215_prog_ar_aging.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test216_prog_gl_post](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test216_prog_gl_post.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test217_prog_inv_reorder](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test217_prog_inv_reorder.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test218_prog_payroll](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test218_prog_payroll.rpgle) | Yes | ❌ | ✅ | ❌ ⚠️ | [why](#test218_prog_payroll) | 2026-10-27 |
-| [test220_overlay_alias](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test220_overlay_alias.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test221_ospec_decimals](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test221_ospec_decimals.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test222_half_adjust](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test222_half_adjust.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test223_editc_decimals](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test223_editc_decimals.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test224_fixed_dspec_inz](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test224_fixed_dspec_inz.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test225_decimal_division](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test225_decimal_division.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test226_subfield_inz](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test226_subfield_inz.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test227_proc_globals](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test227_proc_globals.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test228_exsr_order](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test228_exsr_order.rpgle) | Yes | ⏱ | ✅ | ❌ ⚠️ | [why](#test228_exsr_order) | 2026-10-27 |
-| [test229_char_compare](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test229_char_compare.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test230_ds_subfield_attrs](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test230_ds_subfield_attrs.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test231_assign_fit](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test231_assign_fit.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test232_fixed_conditionals](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test232_fixed_conditionals.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test235_copy_eof](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test235_copy_eof.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test236_assign_fit_paths](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test236_assign_fit_paths.rpgle) | No | ❌ | ✅ | ❌ | [why](#test236_assign_fit_paths) | 2026-10-27 |
-| [test239_numeric_overflow](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test239_numeric_overflow.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test240_fixed_arith_trunc](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test240_fixed_arith_trunc.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test242_hex_nul](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test242_hex_nul.rpgle) | No | ✅ | ✅ | ❌ | [why](#test242_hex_nul) | 2026-10-27 |
-| [test243_array_init](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test243_array_init.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test244_pi_star_n](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test244_pi_star_n.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test245_bare_call](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test245_bare_call.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test246_const_params](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test246_const_params.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test248_proc_no_pi](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test248_proc_no_pi.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test249_ds_subfield_types](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test249_ds_subfield_types.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test250_dcl_s_keywords](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test250_dcl_s_keywords.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test251_ds_template](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test251_ds_template.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test252_nested_target](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test252_nested_target.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test253_unqualified_subfields](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test253_unqualified_subfields.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test254_fixed_unqualified_ds](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test254_fixed_unqualified_ds.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test259_not_precedence](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test259_not_precedence.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test267_compound_assign](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test267_compound_assign.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test268_inlr_indicator](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test268_inlr_indicator.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test269_fixed_inlr](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test269_fixed_inlr.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test282_ctdata](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test282_ctdata.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test283_fixed_ctdata](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test283_fixed_ctdata.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test302_ds_blank_inz](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test302_ds_blank_inz.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test303_edit_codes](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test303_edit_codes.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test305_on_error_codes](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test305_on_error_codes.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test306_keyword_names](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test306_keyword_names.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test310_pssr_proc](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test310_pssr_proc.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test311_subst_range](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test311_subst_range.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test312_snd_msg_escape](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test312_snd_msg_escape.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test313_dump_debug](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test313_dump_debug.rpgle) | No | ✅ | ✅ | ❌ | [why](#test313_dump_debug) | 2026-10-27 |
-| [test314_dump_always](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test314_dump_always.rpgle) | No | ✅ | ✅ | ❌ | [why](#test314_dump_always) | 2026-10-27 |
-| [test315_ds_position_overlap](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test315_ds_position_overlap.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test316_test_subfield](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test316_test_subfield.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test317_numeric_bif_char](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test317_numeric_bif_char.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test318_fixed_inz_sys](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test318_fixed_inz_sys.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test319_begsr_in_proc](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test319_begsr_in_proc.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test320_ds_as_char](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test320_ds_as_char.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test321_ds_unnamed](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test321_ds_unnamed.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test322_fixed_ds_unnamed](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test322_fixed_ds_unnamed.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test323_likeds_overlay](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test323_likeds_overlay.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test336_exit_status](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test336_exit_status.rpgle) | Yes | ❌ | ✅ | ❌ ⚠️ | [why](#test336_exit_status) | 2026-10-27 |
-| [test337_exit_status_set](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test337_exit_status_set.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test338_extpgm_types](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test338_extpgm_types.rpgle) | Yes | ❌ | ✅ | ❌ ⚠️ | [why](#test338_extpgm_types) | 2026-10-27 |
-| [test339_call_errors](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test339_call_errors.rpgle) | Yes | ❌ | ✅ | ❌ ⚠️ | [why](#test339_call_errors) | 2026-10-27 |
-| [test340_call_c_program](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test340_call_c_program.rpgle) | Yes | ❌ | ✅ | ❌ ⚠️ | [why](#test340_call_c_program) | 2026-10-27 |
-| [test341_int_sizes](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test341_int_sizes.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test343_fixed_int20](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test343_fixed_int20.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test344_ind_inz](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test344_ind_inz.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test345_fixed_ind_inz](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test345_fixed_ind_inz.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test346_timestamp_duration](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test346_timestamp_duration.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test347_ind_as_char](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test347_ind_as_char.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test348_date_month_end](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test348_date_month_end.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test361_in_array](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test361_in_array.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test368_elseif_directive](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test368_elseif_directive.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test374_proc_return_ind](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test374_proc_return_ind.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test378_local_hides_global](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test378_local_hides_global.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test379_subst_target](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test379_subst_target.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test380_fixed_subst_target](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test380_fixed_subst_target.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test384_fixed_starts_with_directive](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test384_fixed_starts_with_directive.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test385_fixed_starts_with_free](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test385_fixed_starts_with_free.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test389_omit_args](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test389_omit_args.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test396_scanrpl_portion](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test396_scanrpl_portion.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test398_scanrpl_empty_scan](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test398_scanrpl_empty_scan.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test399_options_trim](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test399_options_trim.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test408_ds_column](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test408_ds_column.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test414_proc_forward](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test414_proc_forward.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test423_bit_chars](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test423_bit_chars.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test426_auto_next](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test426_auto_next.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test431_select_when_is](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test431_select_when_is.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test439_fixed_cspec_move_dt_unmonitored](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test439_fixed_cspec_move_dt_unmonitored.rpgle) | Yes | ❌ | ❌ | ✅ |  | 2026-10-27 |
-| [test440_fixed_cspec_move_bad_digit](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test440_fixed_cspec_move_bad_digit.rpgle) | Yes | ❌ | ❌ | ✅ |  | 2026-10-27 |
-| [test441_fixed_ispec_rid_persist](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test441_fixed_ispec_rid_persist.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test442_like_subfield](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test442_like_subfield.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test445_overload_with_prototypes](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test445_overload_with_prototypes.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test447_likeds_dim_subfield](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test447_likeds_dim_subfield.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
-| [test448_fixed_dspec_likeds_dim](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test448_fixed_dspec_likeds_dim.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test01_hello](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test01_hello.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test02_arithmetic](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test02_arithmetic.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test03_types](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test03_types.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test04_bifs](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test04_bifs.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test05_if](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test05_if.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test06_loops](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test06_loops.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test07_select](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test07_select.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test08_procedures](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test08_procedures.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test09_datastructs](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test09_datastructs.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test10_bifs_expanded](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test10_bifs_expanded.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test12_monitor](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test12_monitor.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test13_subroutines](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test13_subroutines.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test14_indicators](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test14_indicators.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test15_dou](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test15_dou.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test16_copy](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test16_copy.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test17_constants](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test17_constants.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test18_datetime](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test18_datetime.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test19_math_bifs](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test19_math_bifs.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test20_memory_bifs](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test20_memory_bifs.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test21_parms](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test21_parms.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test22_status_error](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test22_status_error.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test23_reset_clear](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test23_reset_clear.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test24_max_min](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test24_max_min.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test25_dclf](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test25_dclf.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test26_pointers](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test26_pointers.rpgle) | No | ✅ | ✅ | ❌ | [why](#test26_pointers) | 2026-10-27 |
+| [test27_arrays](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test27_arrays.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test28_conditional](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test28_conditional.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test29_dclsubf_parm](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test29_dclsubf_parm.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test30_like](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test30_like.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test31_lookup_sorta](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test31_lookup_sorta.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test32_editc_editw](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test32_editc_editw.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test33_replace](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test33_replace.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test34_check](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test34_check.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test35_evalcorr](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test35_evalcorr.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test36_ds_params](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test36_ds_params.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test37_inzsr](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test37_inzsr.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test38_ctlopt](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test38_ctlopt.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test39_figconst](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test39_figconst.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test40_evalr_leavesr](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test40_evalr_leavesr.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test41_string_bifs](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test41_string_bifs.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test42_onexit](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test42_onexit.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test43_static](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test43_static.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test44_alloc](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test44_alloc.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test45_array_bifs](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test45_array_bifs.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test46_options](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test46_options.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test47_test](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test47_test.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test50_numeric_bifs](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test50_numeric_bifs.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test51_string_bifs](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test51_string_bifs.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test52_array_bifs](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test52_array_bifs.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test53_datetime_bifs](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test53_datetime_bifs.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test54_memory_bifs](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test54_memory_bifs.rpgle) | No | ✅ | ✅ | ❌ | [why](#test54_memory_bifs) | 2026-10-27 |
+| [test55_figconst](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test55_figconst.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test56_ctlopt_main](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test56_ctlopt_main.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test57_datfmt](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test57_datfmt.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test58_foreach_in](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test58_foreach_in.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test59_passed_omitted](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test59_passed_omitted.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test60_datatypes](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test60_datatypes.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test62_overlay_pos](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test62_overlay_pos.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test64_omit](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test64_omit.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test65_actgrp](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test65_actgrp.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test66_pssr](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test66_pssr.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test67_pssr_error](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test67_pssr_error.rpgle) | Yes | ❌ | ❌ | ✅ |  | 2026-10-27 |
+| [test68_bitwise_power](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test68_bitwise_power.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test69_scanr](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test69_scanr.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test70_editflt_unsh](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test70_editflt_unsh.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test71_enum_boolean](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test71_enum_boolean.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test72_dim_var](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test72_dim_var.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test73_date_formats](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test73_date_formats.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test74_concat](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test74_concat.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test75_tlookup_elem](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test75_tlookup_elem.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test76_ds_dim_var](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test76_ds_dim_var.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test87](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test87.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test88](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test88.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test89](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test89.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test90_psds_basic](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test90_psds_basic.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test91_psds_monitor](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test91_psds_monitor.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test92_data_area_lda](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test92_data_area_lda.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test93_data_area_named](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test93_data_area_named.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test94_extender_h](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test94_extender_h.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test95_extender_e](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test95_extender_e.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test96_da_status401](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test96_da_status401.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test99_data_into](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test99_data_into.rpgle) | No | ❌ | ✅ | ❌ | [why](#test99_data_into) | 2026-10-27 |
+| [test100_data_gen](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test100_data_gen.rpgle) | No | ❌ | ✅ | ❌ | [why](#test100_data_gen) | 2026-10-27 |
+| [test101_user](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test101_user.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test102_snd_msg](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test102_snd_msg.rpgle) | No | ✅ | ✅ | ❌ | [why](#test102_snd_msg) | 2026-10-27 |
+| [test110_overload](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test110_overload.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test111_elem_alloc](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test111_elem_alloc.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test112_data_into_csv](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test112_data_into_csv.rpgle) | No | ❌ | ✅ | ❌ | [why](#test112_data_into_csv) | 2026-10-27 |
+| [test113_data_gen_csv](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test113_data_gen_csv.rpgle) | No | ❌ | ✅ | ❌ | [why](#test113_data_gen_csv) | 2026-10-27 |
+| [test114_data_into_json_parser](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test114_data_into_json_parser.rpgle) | No | ❌ | ✅ | ❌ | [why](#test114_data_into_json_parser) | 2026-10-27 |
+| [test115_dump](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test115_dump.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test116_fixed_hd](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test116_fixed_hd.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test117_fixed_free_hello](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test117_fixed_free_hello.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test120_fixed_varchar](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test120_fixed_varchar.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test121_fixed_varchar_subfield](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test121_fixed_varchar_subfield.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test123_fixed_ds_dim](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test123_fixed_ds_dim.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test124_fixed_overlay](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test124_fixed_overlay.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test125_fixed_cspec_if](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test125_fixed_cspec_if.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test126_fixed_cspec_dow_dou](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test126_fixed_cspec_dow_dou.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test127_fixed_cspec_for](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test127_fixed_cspec_for.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test128_fixed_cspec_select](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test128_fixed_cspec_select.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test129_fixed_cspec_subr](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test129_fixed_cspec_subr.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test130_fixed_cspec_eval_callp](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test130_fixed_cspec_eval_callp.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test131_fixed_cspec_clear_sorta](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test131_fixed_cspec_clear_sorta.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test132_fixed_cspec_monitor](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test132_fixed_cspec_monitor.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test133_fixed_cspec_continuation](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test133_fixed_cspec_continuation.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test134_fixed_cspec_mixed_free](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test134_fixed_cspec_mixed_free.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test139_fixed_copy_dspec](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test139_fixed_copy_dspec.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test140_fixed_copy_cspec](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test140_fixed_copy_cspec.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test141_fixed_copy_nested](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test141_fixed_copy_nested.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test142_fixed_copy_in_free](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test142_fixed_copy_in_free.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test148_fixed_cspec_goto_tag](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test148_fixed_cspec_goto_tag.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test149_fixed_cspec_goto_in_begsr](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test149_fixed_cspec_goto_in_begsr.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test150_fixed_cspec_arith](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test150_fixed_cspec_arith.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test151_fixed_cspec_zadd_zsub](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test151_fixed_cspec_zadd_zsub.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test154_fixed_ispec_single](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test154_fixed_ispec_single.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test155_fixed_ispec_multi](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test155_fixed_ispec_multi.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test156_fixed_ispec_field_ind](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test156_fixed_ispec_field_ind.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test157_fixed_ispec_update](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test157_fixed_ispec_update.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test158_fixed_ospec_editcode](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test158_fixed_ospec_editcode.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test159_fixed_ispec_zone](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test159_fixed_ispec_zone.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test161_fixed_subf_dim](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test161_fixed_subf_dim.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test162_fixed_subf_like](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test162_fixed_subf_like.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test163_subfield_like_dim](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test163_subfield_like_dim.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test164_fixed_cspec_cond_ind](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test164_fixed_cspec_cond_ind.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test167_fixed_cspec_cond_anor](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test167_fixed_cspec_cond_anor.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test170_fixed_cspec_move](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test170_fixed_cspec_move.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test175_fixed_cspec_call_parm](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test175_fixed_cspec_call_parm.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test177_fixed_cspec_call_var](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test177_fixed_cspec_call_var.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test180_fixed_cspec_modern_opcodes](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test180_fixed_cspec_modern_opcodes.rpgle) | No | ❌ | ✅ | ❌ | [why](#test180_fixed_cspec_modern_opcodes) | 2026-10-27 |
+| [test182_fixed_cspec_cas_cab](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test182_fixed_cspec_cas_cab.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test186_fixed_cspec_comp](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test186_fixed_cspec_comp.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test191_fixed_cspec_move_num](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test191_fixed_cspec_move_num.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test192_fixed_cspec_move_char_to_num](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test192_fixed_cspec_move_char_to_num.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test193_fixed_cspec_move_num_to_char](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test193_fixed_cspec_move_num_to_char.rpgle) | No | ✅ | ✅ | ❌ | [why](#test193_fixed_cspec_move_num_to_char) | 2026-10-27 |
+| [test196_fixed_cspec_move_data_exc](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test196_fixed_cspec_move_data_exc.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test197_fixed_cspec_plist](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test197_fixed_cspec_plist.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test198_fixed_cspec_parm_f1f2](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test198_fixed_cspec_parm_f1f2.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test204_fixed_cspec_entry_caller](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test204_fixed_cspec_entry_caller.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test205_fixed_cspec_entry_f2](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test205_fixed_cspec_entry_f2.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test208_fixed_cspec_move_date](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test208_fixed_cspec_move_date.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test209_fixed_cspec_move_dt_nosep](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test209_fixed_cspec_move_dt_nosep.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test210_fixed_cspec_move_timestamp](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test210_fixed_cspec_move_timestamp.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test211_fixed_cspec_move_dt_align](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test211_fixed_cspec_move_dt_align.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test212_fixed_cspec_move_dt_err](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test212_fixed_cspec_move_dt_err.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test215_prog_ar_aging](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test215_prog_ar_aging.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test216_prog_gl_post](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test216_prog_gl_post.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test217_prog_inv_reorder](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test217_prog_inv_reorder.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test218_prog_payroll](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test218_prog_payroll.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test220_overlay_alias](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test220_overlay_alias.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test221_ospec_decimals](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test221_ospec_decimals.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test222_half_adjust](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test222_half_adjust.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test223_editc_decimals](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test223_editc_decimals.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test224_fixed_dspec_inz](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test224_fixed_dspec_inz.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test225_decimal_division](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test225_decimal_division.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test226_subfield_inz](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test226_subfield_inz.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test227_proc_globals](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test227_proc_globals.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test228_exsr_order](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test228_exsr_order.rpgle) | Yes | ⏱ | ✅ | ❌ ⚠️ | [why](#test228_exsr_order) | 2026-10-27 |
+| [test229_char_compare](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test229_char_compare.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test230_ds_subfield_attrs](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test230_ds_subfield_attrs.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test231_assign_fit](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test231_assign_fit.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test232_fixed_conditionals](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test232_fixed_conditionals.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test235_copy_eof](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test235_copy_eof.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test236_assign_fit_paths](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test236_assign_fit_paths.rpgle) | No | ❌ | ✅ | ❌ | [why](#test236_assign_fit_paths) | 2026-10-27 |
+| [test239_numeric_overflow](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test239_numeric_overflow.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test240_fixed_arith_trunc](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test240_fixed_arith_trunc.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test242_hex_nul](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test242_hex_nul.rpgle) | No | ✅ | ✅ | ❌ | [why](#test242_hex_nul) | 2026-10-27 |
+| [test243_array_init](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test243_array_init.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test244_pi_star_n](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test244_pi_star_n.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test245_bare_call](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test245_bare_call.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test246_const_params](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test246_const_params.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test248_proc_no_pi](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test248_proc_no_pi.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test249_ds_subfield_types](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test249_ds_subfield_types.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test250_dcl_s_keywords](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test250_dcl_s_keywords.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test251_ds_template](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test251_ds_template.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test252_nested_target](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test252_nested_target.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test253_unqualified_subfields](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test253_unqualified_subfields.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test254_fixed_unqualified_ds](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test254_fixed_unqualified_ds.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test259_not_precedence](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test259_not_precedence.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test267_compound_assign](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test267_compound_assign.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test268_inlr_indicator](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test268_inlr_indicator.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test269_fixed_inlr](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test269_fixed_inlr.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test282_ctdata](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test282_ctdata.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test283_fixed_ctdata](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test283_fixed_ctdata.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test302_ds_blank_inz](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test302_ds_blank_inz.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test303_edit_codes](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test303_edit_codes.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test305_on_error_codes](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test305_on_error_codes.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test306_keyword_names](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test306_keyword_names.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test310_pssr_proc](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test310_pssr_proc.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test311_subst_range](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test311_subst_range.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test312_snd_msg_escape](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test312_snd_msg_escape.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test313_dump_debug](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test313_dump_debug.rpgle) | No | ✅ | ✅ | ❌ | [why](#test313_dump_debug) | 2026-10-27 |
+| [test314_dump_always](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test314_dump_always.rpgle) | No | ✅ | ✅ | ❌ | [why](#test314_dump_always) | 2026-10-27 |
+| [test315_ds_position_overlap](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test315_ds_position_overlap.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test316_test_subfield](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test316_test_subfield.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test317_numeric_bif_char](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test317_numeric_bif_char.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test318_fixed_inz_sys](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test318_fixed_inz_sys.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test319_begsr_in_proc](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test319_begsr_in_proc.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test320_ds_as_char](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test320_ds_as_char.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test321_ds_unnamed](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test321_ds_unnamed.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test322_fixed_ds_unnamed](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test322_fixed_ds_unnamed.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test323_likeds_overlay](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test323_likeds_overlay.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test336_exit_status](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test336_exit_status.rpgle) | Yes | ❌ | ❌ | ✅ |  | 2026-10-27 |
+| [test337_exit_status_set](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test337_exit_status_set.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test338_extpgm_types](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test338_extpgm_types.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test339_call_errors](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test339_call_errors.rpgle) | Yes | ✅ | ✅ | ❌ ⚠️ | [why](#test339_call_errors) | 2026-10-27 |
+| [test340_call_c_program](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test340_call_c_program.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test341_int_sizes](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test341_int_sizes.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test343_fixed_int20](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test343_fixed_int20.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test344_ind_inz](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test344_ind_inz.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test345_fixed_ind_inz](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test345_fixed_ind_inz.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test346_timestamp_duration](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test346_timestamp_duration.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test347_ind_as_char](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test347_ind_as_char.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test348_date_month_end](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test348_date_month_end.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test361_in_array](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test361_in_array.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test368_elseif_directive](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test368_elseif_directive.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test374_proc_return_ind](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test374_proc_return_ind.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test378_local_hides_global](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test378_local_hides_global.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test379_subst_target](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test379_subst_target.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test380_fixed_subst_target](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test380_fixed_subst_target.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test384_fixed_starts_with_directive](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test384_fixed_starts_with_directive.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test385_fixed_starts_with_free](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test385_fixed_starts_with_free.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test389_omit_args](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test389_omit_args.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test396_scanrpl_portion](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test396_scanrpl_portion.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test398_scanrpl_empty_scan](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test398_scanrpl_empty_scan.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test399_options_trim](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test399_options_trim.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test408_ds_column](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test408_ds_column.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test414_proc_forward](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test414_proc_forward.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test423_bit_chars](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test423_bit_chars.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test426_auto_next](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test426_auto_next.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test431_select_when_is](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test431_select_when_is.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test439_fixed_cspec_move_dt_unmonitored](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test439_fixed_cspec_move_dt_unmonitored.rpgle) | Yes | ❌ | ❌ | ✅ |  | 2026-10-27 |
+| [test440_fixed_cspec_move_bad_digit](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test440_fixed_cspec_move_bad_digit.rpgle) | Yes | ❌ | ❌ | ✅ |  | 2026-10-27 |
+| [test441_fixed_ispec_rid_persist](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test441_fixed_ispec_rid_persist.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test442_like_subfield](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test442_like_subfield.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test445_overload_with_prototypes](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test445_overload_with_prototypes.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test447_likeds_dim_subfield](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test447_likeds_dim_subfield.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
+| [test448_fixed_dspec_likeds_dim](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test448_fixed_dspec_likeds_dim.rpgle) | Yes | ✅ | ✅ | ✅ |  | 2026-10-27 |
 
-## Details (26)
+## Details (16)
 
 For each program that differs, or is expected to: why, IBM's error if the program ended in one, and the output side by side — lines only rpgc displays are marked `-`, lines only IBM i displays `+`.
 
 ### test26_pointers
 
-[`test26_pointers.rpgle`](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test26_pointers.rpgle) — should differ by design; it did.
+[`test26_pointers.rpgle`](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test26_pointers.rpgle) — should differ by design; it did.
 
 **Differs by design, following from the platform**: a pointer is 16 bytes on IBM i and 8 where rpgc runs, so %SIZE of one differs
 
@@ -312,7 +312,7 @@ For each program that differs, or is expected to: why, IBM's error if the progra
 
 ### test54_memory_bifs
 
-[`test54_memory_bifs.rpgle`](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test54_memory_bifs.rpgle) — should differ by design; it did.
+[`test54_memory_bifs.rpgle`](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test54_memory_bifs.rpgle) — should differ by design; it did.
 
 **Differs by design, following from the platform**: the program's name: RPGCXRUN is the object the execution harness creates on IBM i; rpgc's program is main
 
@@ -327,7 +327,7 @@ For each program that differs, or is expected to: why, IBM's error if the progra
 
 ### test99_data_into
 
-[`test99_data_into.rpgle`](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test99_data_into.rpgle) — should differ by design; it did.
+[`test99_data_into.rpgle`](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test99_data_into.rpgle) — should differ by design; it did.
 
 **Differs by design, following from the platform**: DATA-INTO names a parser program; the parsers the tests use are built into rpgc and do not exist on IBM i (RNX0355)
 
@@ -351,7 +351,7 @@ IBM i: `CEE9901 Application error. RNX0355 unmonitored by RPGCXRUN at statement 
 
 ### test100_data_gen
 
-[`test100_data_gen.rpgle`](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test100_data_gen.rpgle) — should differ by design; it did.
+[`test100_data_gen.rpgle`](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test100_data_gen.rpgle) — should differ by design; it did.
 
 **Differs by design, following from the platform**: DATA-GEN names a generator program; the ones the tests use are built into rpgc and do not exist on IBM i (RNX0355)
 
@@ -368,7 +368,7 @@ IBM i: `CEE9901 Application error. RNX0355 unmonitored by RPGCXRUN at statement 
 
 ### test102_snd_msg
 
-[`test102_snd_msg.rpgle`](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test102_snd_msg.rpgle) — should differ by design; it did.
+[`test102_snd_msg.rpgle`](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test102_snd_msg.rpgle) — should differ by design; it did.
 
 **Differs by design, following from the platform**: *INFO, *DIAG and *COMP go to the job log on IBM i; rpgc has none and prints them (*ESCAPE matches: test312)
 
@@ -385,7 +385,7 @@ IBM i: `CEE9901 Application error. RNX0355 unmonitored by RPGCXRUN at statement 
 
 ### test112_data_into_csv
 
-[`test112_data_into_csv.rpgle`](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test112_data_into_csv.rpgle) — should differ by design; it did.
+[`test112_data_into_csv.rpgle`](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test112_data_into_csv.rpgle) — should differ by design; it did.
 
 **Differs by design, following from the platform**: DATA-INTO names a parser program; the parsers the tests use are built into rpgc and do not exist on IBM i (RNX0355)
 
@@ -408,7 +408,7 @@ IBM i: `CEE9901 Application error. RNX0355 unmonitored by RPGCXRUN at statement 
 
 ### test113_data_gen_csv
 
-[`test113_data_gen_csv.rpgle`](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test113_data_gen_csv.rpgle) — should differ by design; it did.
+[`test113_data_gen_csv.rpgle`](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test113_data_gen_csv.rpgle) — should differ by design; it did.
 
 **Differs by design, following from the platform**: DATA-GEN names a generator program; the ones the tests use are built into rpgc and do not exist on IBM i (RNX0355)
 
@@ -427,7 +427,7 @@ IBM i: `CEE9901 Application error. RNX0355 unmonitored by RPGCXRUN at statement 
 
 ### test114_data_into_json_parser
 
-[`test114_data_into_json_parser.rpgle`](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test114_data_into_json_parser.rpgle) — should differ by design; it did.
+[`test114_data_into_json_parser.rpgle`](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test114_data_into_json_parser.rpgle) — should differ by design; it did.
 
 **Differs by design, following from the platform**: DATA-INTO names a parser program; the parsers the tests use are built into rpgc and do not exist on IBM i (RNX0355)
 
@@ -443,42 +443,9 @@ IBM i: `CEE9901 Application error. RNX0355 unmonitored by RPGCXRUN at statement 
 -{"NAME":"Eve","AGE":35,"CITY":"Denver"}
 ```
 
-### test175_fixed_cspec_call_parm
-
-[`test175_fixed_cspec_call_parm.rpgle`](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test175_fixed_cspec_call_parm.rpgle) — should run the same; it did not. ⚠️
-
-**Not yet investigated**.
-
-IBM i: `CEE9901 Application error. MCH3401 unmonitored by RPGCXRUN at statement 0000000007, instruction X'0000'..`
-
-```diff
---- rpgc
-+++ IBM i
-@@ -1,4 +0,0 @@
--42
--called
--100
--101
-```
-
-### test177_fixed_cspec_call_var
-
-[`test177_fixed_cspec_call_var.rpgle`](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test177_fixed_cspec_call_var.rpgle) — should run the same; it did not. ⚠️
-
-**Not yet investigated**.
-
-IBM i: `CEE9901 Application error. MCH3401 unmonitored by RPGCXRUN at statement 0000000008, instruction X'0000'..`
-
-```diff
---- rpgc
-+++ IBM i
-@@ -1 +0,0 @@
--10 called
-```
-
 ### test180_fixed_cspec_modern_opcodes
 
-[`test180_fixed_cspec_modern_opcodes.rpgle`](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test180_fixed_cspec_modern_opcodes.rpgle) — should differ by design; it did.
+[`test180_fixed_cspec_modern_opcodes.rpgle`](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test180_fixed_cspec_modern_opcodes.rpgle) — should differ by design; it did.
 
 **Differs by design, following from the platform**: DATA-INTO names a parser program; the parsers the tests use are built into rpgc and do not exist on IBM i (RNX0355)
 
@@ -495,9 +462,9 @@ IBM i: `CEE9901 Application error. RNX0355 unmonitored by RPGCXRUN at statement 
 
 ### test193_fixed_cspec_move_num_to_char
 
-[`test193_fixed_cspec_move_num_to_char.rpgle`](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test193_fixed_cspec_move_num_to_char.rpgle) — should run the same; it did not. ⚠️
+[`test193_fixed_cspec_move_num_to_char.rpgle`](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test193_fixed_cspec_move_num_to_char.rpgle) — should differ by design; it did.
 
-**Not yet investigated**.
+**Differs by design, following from the platform**: a negative zero digit is the byte x'D0', which is '}' in CCSID 37, as rpgc shows it, and 'u' with an umlaut in CCSID 273, PUB400's job CCSID
 
 ```diff
 --- rpgc
@@ -510,115 +477,13 @@ IBM i: `CEE9901 Application error. RNX0355 unmonitored by RPGCXRUN at statement 
  [ZZ210991]
 ```
 
-### test197_fixed_cspec_plist
-
-[`test197_fixed_cspec_plist.rpgle`](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test197_fixed_cspec_plist.rpgle) — should run the same; it did not. ⚠️
-
-**Not yet investigated**.
-
-IBM i: `CEE9901 Application error. MCH3401 unmonitored by RPGCXRUN at statement 0000000012, instruction X'0000'..`
-
-```diff
---- rpgc
-+++ IBM i
-@@ -1,6 +0,0 @@
--[11]
--[12]
--[13]
--[13]
--[14]
--[called    ]
-```
-
-### test198_fixed_cspec_parm_f1f2
-
-[`test198_fixed_cspec_parm_f1f2.rpgle`](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test198_fixed_cspec_parm_f1f2.rpgle) — should run the same; it did not. ⚠️
-
-**Not yet investigated**.
-
-IBM i: `CEE9901 Application error. MCH3401 unmonitored by RPGCXRUN at statement 0000000020, instruction X'0000'..`
-
-```diff
---- rpgc
-+++ IBM i
-@@ -1,10 +0,0 @@
--[41]
--[42]
--[42]
--[seeded    ]
--[called    ]
--[called    ]
--[101]
--[-1]
--[102]
--[102]
-```
-
-### test204_fixed_cspec_entry_caller
-
-[`test204_fixed_cspec_entry_caller.rpgle`](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test204_fixed_cspec_entry_caller.rpgle) — should run the same; it did not. ⚠️
-
-**Not yet investigated**.
-
-IBM i: `CEE9901 Application error. MCH3401 unmonitored by RPGCXRUN at statement 0000000008, instruction X'0000'..`
-
-```diff
---- rpgc
-+++ IBM i
-@@ -1,3 +0,0 @@
--[42]
--[entered   ]
--[44]
-```
-
-### test205_fixed_cspec_entry_f2
-
-[`test205_fixed_cspec_entry_f2.rpgle`](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test205_fixed_cspec_entry_f2.rpgle) — should run the same; it did not. ⚠️
-
-**Not yet investigated**.
-
-IBM i: `CEE9901 Application error. MCH3401 unmonitored by RPGCXRUN at statement 0000000020, instruction X'0000'..`
-
-```diff
---- rpgc
-+++ IBM i
-@@ -1,3 +0,0 @@
--1 40 returned
--2 41 returned
--3 45 returned
-```
-
-### test218_prog_payroll
-
-[`test218_prog_payroll.rpgle`](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test218_prog_payroll.rpgle) — should run the same; it did not. ⚠️
-
-**Not yet investigated**.
-
-IBM i: `CEE9901 Application error. MCH3401 unmonitored by RPGCXRUN at statement 0000000121, instruction X'0000'..`
-
-```diff
---- rpgc
-+++ IBM i
-@@ -1,10 +1 @@
- PAYROLL REGISTER  PERIOD ENDING 2026-06-30
--E001 SMITH J    855.00 TAX 155.10 NET 699.90
--E002 JONES A    868.50 TAX 174.57 NET 693.93
--E003 BROWN K    1,250.00 TAX 225.50 NET 1,024.50
--E004 DAVIS M    899.00 TAX 197.78 NET 701.22
--E005 WILSON T   540.00 TAX 52.80 NET 487.20
------ TOTALS ----
--GROSS 4,412.50  TAX 805.75
--NET   3,606.75
--OVERTIME HOURS 17.50 ON 2 EMPLOYEES
-```
-
 ### test228_exsr_order
 
-[`test228_exsr_order.rpgle`](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test228_exsr_order.rpgle) — should run the same; it did not. ⚠️
+[`test228_exsr_order.rpgle`](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test228_exsr_order.rpgle) — should run the same; it did not. ⚠️
 
 **The test relies on something IBM i does not do**: its subroutines call each other recursively; an IBM i subroutine has one return point, which the recursion overwrites, so the program loops
 
-IBM i: `test228_exsr_order.rpgle after 60s, ending job 245404/QUSER/QP0ZSPWT`
+IBM i: `test228_exsr_order.rpgle after 60s, ending job 295832/QUSER/QP0ZSPWT`
 
 ```diff
 --- rpgc
@@ -629,7 +494,7 @@ IBM i: `test228_exsr_order.rpgle after 60s, ending job 245404/QUSER/QP0ZSPWT`
 
 ### test236_assign_fit_paths
 
-[`test236_assign_fit_paths.rpgle`](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test236_assign_fit_paths.rpgle) — should differ by design; it did.
+[`test236_assign_fit_paths.rpgle`](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test236_assign_fit_paths.rpgle) — should differ by design; it did.
 
 **Differs by design, following from the platform**: its DATA-INTO names rpgc's built-in JSON parser, which does not exist on IBM i (RNX0355); everything before it matches
 
@@ -646,7 +511,7 @@ IBM i: `CEE9901 Application error. RNX0355 unmonitored by RPGCXRUN at statement 
 
 ### test242_hex_nul
 
-[`test242_hex_nul.rpgle`](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test242_hex_nul.rpgle) — should differ by design; it did.
+[`test242_hex_nul.rpgle`](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test242_hex_nul.rpgle) — should differ by design; it did.
 
 **Differs by design, following from the platform**: a hex literal is bytes in the job's character set: x'C1C2' is 'AB' in EBCDIC, not in ASCII
 
@@ -663,7 +528,7 @@ IBM i: `CEE9901 Application error. RNX0355 unmonitored by RPGCXRUN at statement 
 
 ### test313_dump_debug
 
-[`test313_dump_debug.rpgle`](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test313_dump_debug.rpgle) — should differ by design; it did.
+[`test313_dump_debug.rpgle`](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test313_dump_debug.rpgle) — should differ by design; it did.
 
 **Differs by design, following from the platform**: IBM i writes the dump to a spooled file (QPPGMDMP); rpgc has none and prints it
 
@@ -679,7 +544,7 @@ IBM i: `CEE9901 Application error. RNX0355 unmonitored by RPGCXRUN at statement 
 
 ### test314_dump_always
 
-[`test314_dump_always.rpgle`](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test314_dump_always.rpgle) — should differ by design; it did.
+[`test314_dump_always.rpgle`](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test314_dump_always.rpgle) — should differ by design; it did.
 
 **Differs by design, following from the platform**: IBM i writes the dump to a spooled file (QPPGMDMP); rpgc has none and prints it
 
@@ -692,79 +557,21 @@ IBM i: `CEE9901 Application error. RNX0355 unmonitored by RPGCXRUN at statement 
  AFTER DUMP
 ```
 
-### test336_exit_status
-
-[`test336_exit_status.rpgle`](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test336_exit_status.rpgle) — should run the same; it did not. ⚠️
-
-**Not yet investigated**.
-
-IBM i: `CEE9901 Application error. RNX0233 unmonitored by RPGCXRUN at statement *N, instruction X'0000'..`
-
-```diff
---- rpgc
-+++ IBM i
-@@ -1,2 +1 @@
- set 16
--The program ended with halt indicator H3 on.
-```
-
-### test338_extpgm_types
-
-[`test338_extpgm_types.rpgle`](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test338_extpgm_types.rpgle) — should run the same; it did not. ⚠️
-
-**Not yet investigated**.
-
-IBM i: `CEE9901 Application error. MCH3401 unmonitored by RPGCXRUN at statement 0000000048, instruction X'0000'..`
-
-```diff
---- rpgc
-+++ IBM i
-@@ -1,9 +0,0 @@
--callee got k=KEY1
--c=[abc!    ] v=[hello world]
--i5=-123 i10=-80000 i20=900001
--u=4000000001 p=-1235.56 z=12.34
--f=250
--flag turned off
--d=2024-02-29 t=00.15.00
--ts=2025-01-01-00.00.00.000000
--rec=NEW 15 -99.50
-```
-
 ### test339_call_errors
 
-[`test339_call_errors.rpgle`](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test339_call_errors.rpgle) — should run the same; it did not. ⚠️
+[`test339_call_errors.rpgle`](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test339_call_errors.rpgle) — should run the same; it did not. ⚠️
 
 **Not yet investigated**.
-
-IBM i: `CEE9901 Application error. MCH3401 unmonitored by RPGCXRUN at statement 0000000031, instruction X'0000'..`
 
 ```diff
 --- rpgc
 +++ IBM i
-@@ -1,5 +1,4 @@
- not found: 211
+@@ -2,4 +2,4 @@
  CALLP(E): 211 1
--ended in error: 202
+ ended in error: 202
 -halt indicator: 202
--normal: 2
-+ended in error: 211
-+halt indicator: 211
-```
-
-### test340_call_c_program
-
-[`test340_call_c_program.rpgle`](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test340_call_c_program.rpgle) — should run the same; it did not. ⚠️
-
-**Not yet investigated**.
-
-IBM i: `CEE9901 Application error. MCH3401 unmonitored by RPGCXRUN at statement 0000000013, instruction X'0000'..`
-
-```diff
---- rpgc
-+++ IBM i
-@@ -1 +0,0 @@
--144 [from C      ] -246.90
++halt indicator: 231
+ normal: 2
 ```
 
 ## Not run
@@ -773,46 +580,46 @@ Run tests the harness does not run on IBM i, and why.
 
 | Program | Why |
 |---|---|
-| [test332_extfile_usropn](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test332_extfile_usropn.rpgle) | IBM i does not compile it |
-| [test334_free_dclf_disk_len](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test334_free_dclf_disk_len.rpgle) | IBM i does not compile it |
-| [test350_block_comments](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test350_block_comments.rpgle) | IBM i does not compile it |
-| [test351_fixed_block_comments](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test351_fixed_block_comments.rpgle) | IBM i does not compile it |
-| [test354_dcl_s_names](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test354_dcl_s_names.rpgle) | IBM i does not compile it |
-| [test355_fstring](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test355_fstring.rpgle) | IBM i does not compile it |
-| [test358_nested_proc](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test358_nested_proc.rpgle) | IBM i does not compile it |
-| [test360_not_in](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test360_not_in.rpgle) | IBM i does not compile it |
-| [test362_regex](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test362_regex.rpgle) | IBM i does not compile it |
-| [test364_subst_nolenchk](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test364_subst_nolenchk.rpgle) | IBM i does not compile it |
-| [test365_fixed_subst_nolenchk](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test365_fixed_subst_nolenchk.rpgle) | IBM i does not compile it |
-| [test366_char_nozero](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test366_char_nozero.rpgle) | IBM i does not compile it |
-| [test369_if_directive_and_or](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test369_if_directive_and_or.rpgle) | IBM i does not compile it |
-| [test370_fixed_if_and_or](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test370_fixed_if_and_or.rpgle) | IBM i does not compile it |
-| [test372_true_false](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test372_true_false.rpgle) | IBM i does not compile it |
-| [test373_fixed_true_false](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test373_fixed_true_false.rpgle) | IBM i does not compile it |
-| [test386_if_bif](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test386_if_bif.rpgle) | IBM i does not compile it |
-| [test390_keyword_args](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test390_keyword_args.rpgle) | IBM i does not compile it |
-| [test397_scanrpl_first_last](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test397_scanrpl_first_last.rpgle) | IBM i does not compile it |
-| [test400_options_upper_lower](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test400_options_upper_lower.rpgle) | IBM i does not compile it |
-| [test402_dynamic_char](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test402_dynamic_char.rpgle) | IBM i does not compile it |
-| [test405_inz_list](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test405_inz_list.rpgle) | IBM i does not compile it |
-| [test409_xfoot_ds_column](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test409_xfoot_ds_column.rpgle) | IBM i does not compile it |
-| [test411_compcorr](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test411_compcorr.rpgle) | IBM i does not compile it |
-| [test415_deprecated](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test415_deprecated.rpgle) | IBM i does not compile it |
-| [test416_lookup_kds](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test416_lookup_kds.rpgle) | IBM i does not compile it |
-| [test418_repeat](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test418_repeat.rpgle) | IBM i does not compile it |
-| [test420_param_default](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test420_param_default.rpgle) | IBM i does not compile it |
-| [test422_progname](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test422_progname.rpgle) | IBM i does not compile it |
-| [test424_binary_literal](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test424_binary_literal.rpgle) | IBM i does not compile it |
-| [test427_foreach_index](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test427_foreach_index.rpgle) | IBM i does not compile it |
-| [test429_compare_proc](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test429_compare_proc.rpgle) | IBM i does not compile it |
-| [test432_when_is_not](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test432_when_is_not.rpgle) | IBM i does not compile it |
-| [test434_empty](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test434_empty.rpgle) | IBM i does not compile it |
-| [test435_hex_bifs](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test435_hex_bifs.rpgle) | IBM i does not compile it |
-| [test436_message_directive](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test436_message_directive.rpgle) | IBM i does not compile it |
-| [test438_fixed_message_directive](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test438_fixed_message_directive.rpgle) | IBM i does not compile it |
-| [test443_like_nested_subfield](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test443_like_nested_subfield.rpgle) | IBM i does not compile it |
-| [test446_overload_ind](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test446_overload_ind.rpgle) | IBM i does not compile it |
-| [test49_extproc](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test49_extproc.rpgle) | links a second object; not run standalone |
-| [test61_no_free](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test61_no_free.rpgle) | IBM i does not compile it |
-| [test85_getenv](https://github.com/danlong005/OpenRPG/blob/9c42164d896ea02cd014aee0c2655a2a28f4ef37/tests/test85_getenv.rpgle) | IBM i does not compile it |
+| [test332_extfile_usropn](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test332_extfile_usropn.rpgle) | IBM i does not compile it |
+| [test334_free_dclf_disk_len](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test334_free_dclf_disk_len.rpgle) | IBM i does not compile it |
+| [test350_block_comments](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test350_block_comments.rpgle) | IBM i does not compile it |
+| [test351_fixed_block_comments](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test351_fixed_block_comments.rpgle) | IBM i does not compile it |
+| [test354_dcl_s_names](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test354_dcl_s_names.rpgle) | IBM i does not compile it |
+| [test355_fstring](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test355_fstring.rpgle) | IBM i does not compile it |
+| [test358_nested_proc](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test358_nested_proc.rpgle) | IBM i does not compile it |
+| [test360_not_in](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test360_not_in.rpgle) | IBM i does not compile it |
+| [test362_regex](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test362_regex.rpgle) | IBM i does not compile it |
+| [test364_subst_nolenchk](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test364_subst_nolenchk.rpgle) | IBM i does not compile it |
+| [test365_fixed_subst_nolenchk](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test365_fixed_subst_nolenchk.rpgle) | IBM i does not compile it |
+| [test366_char_nozero](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test366_char_nozero.rpgle) | IBM i does not compile it |
+| [test369_if_directive_and_or](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test369_if_directive_and_or.rpgle) | IBM i does not compile it |
+| [test370_fixed_if_and_or](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test370_fixed_if_and_or.rpgle) | IBM i does not compile it |
+| [test372_true_false](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test372_true_false.rpgle) | IBM i does not compile it |
+| [test373_fixed_true_false](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test373_fixed_true_false.rpgle) | IBM i does not compile it |
+| [test386_if_bif](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test386_if_bif.rpgle) | IBM i does not compile it |
+| [test390_keyword_args](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test390_keyword_args.rpgle) | IBM i does not compile it |
+| [test397_scanrpl_first_last](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test397_scanrpl_first_last.rpgle) | IBM i does not compile it |
+| [test400_options_upper_lower](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test400_options_upper_lower.rpgle) | IBM i does not compile it |
+| [test402_dynamic_char](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test402_dynamic_char.rpgle) | IBM i does not compile it |
+| [test405_inz_list](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test405_inz_list.rpgle) | IBM i does not compile it |
+| [test409_xfoot_ds_column](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test409_xfoot_ds_column.rpgle) | IBM i does not compile it |
+| [test411_compcorr](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test411_compcorr.rpgle) | IBM i does not compile it |
+| [test415_deprecated](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test415_deprecated.rpgle) | IBM i does not compile it |
+| [test416_lookup_kds](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test416_lookup_kds.rpgle) | IBM i does not compile it |
+| [test418_repeat](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test418_repeat.rpgle) | IBM i does not compile it |
+| [test420_param_default](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test420_param_default.rpgle) | IBM i does not compile it |
+| [test422_progname](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test422_progname.rpgle) | IBM i does not compile it |
+| [test424_binary_literal](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test424_binary_literal.rpgle) | IBM i does not compile it |
+| [test427_foreach_index](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test427_foreach_index.rpgle) | IBM i does not compile it |
+| [test429_compare_proc](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test429_compare_proc.rpgle) | IBM i does not compile it |
+| [test432_when_is_not](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test432_when_is_not.rpgle) | IBM i does not compile it |
+| [test434_empty](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test434_empty.rpgle) | IBM i does not compile it |
+| [test435_hex_bifs](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test435_hex_bifs.rpgle) | IBM i does not compile it |
+| [test436_message_directive](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test436_message_directive.rpgle) | IBM i does not compile it |
+| [test438_fixed_message_directive](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test438_fixed_message_directive.rpgle) | IBM i does not compile it |
+| [test443_like_nested_subfield](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test443_like_nested_subfield.rpgle) | IBM i does not compile it |
+| [test446_overload_ind](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test446_overload_ind.rpgle) | IBM i does not compile it |
+| [test49_extproc](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test49_extproc.rpgle) | links a second object; not run standalone |
+| [test61_no_free](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test61_no_free.rpgle) | IBM i does not compile it |
+| [test85_getenv](https://github.com/danlong005/OpenRPG/blob/e24acb9355a36ceddae723b75af476b48be24702/tests/test85_getenv.rpgle) | IBM i does not compile it |
 
